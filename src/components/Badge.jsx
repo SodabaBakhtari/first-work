@@ -6,4 +6,4 @@ export default function Badge({ label, value }) {
     </div>
   );
 }
- 
+     

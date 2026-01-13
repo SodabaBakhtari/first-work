@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background: #468873;
+    font-size: 16px;
+    color: black;
+
+}
+
+.badge{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border: 2px solid #02463e;
+    border-radius: 8px;
+    background: #f9f3f8;
+}
+.appBadge{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 90px;
+}
+.badge-label{
+    font-weight: bold;
+    color: #25483d;
+}
+.badge-value{
+    color: #333;
+}
+h2 {
+  text-align: center;
+  margin-left: 90px;
+  margin-bottom: 20px;
+  color: #050e06;
+  font-size: 22px;
+  letter-spacing: 1px;
+  padding: 0;
+}
